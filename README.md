@@ -19,3 +19,6 @@ Documentation and a full example API/plugin combo are TBD
 https://github.com/Jerady/addon-commons for the base serviceloader code
 
 https://java-design-patterns.com/ for some neat programming tricks such as the Converter pattern which is a fundamental part of how my plugin api is meant to work
+
+## License
+> Notice: in [Commit 0e442e4](https://github.com/MajickTek/Plugin-Workspace/commit/0e442e483f85b8a2a221a6f36da7f092d46a4ee1), the license changed from GPLv3 to MIT. This license change does not apply retroactively; all previous GPL code is still licensed under the GPL.
